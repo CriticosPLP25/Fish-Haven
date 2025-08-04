@@ -1,0 +1,125 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Mugwero's Fish Haven - Your one-stop shop for quality fish food and services.">
+  <meta name="author" content="Mugwero's Fish Haven">
+  <title>Mugwero's Fish Haven</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <section id="welcome">
+      <h1>Welcome to Mugwero's Fish Haven</h1>
+      <img src="images/Background.png.jpeg" alt="Mugwero's Fish Haven Logo" class="logo" />
+      <p>We serve mouth-watering fish dishes crafted from the freshest local ingredients. Whether you're craving a classic tilapia fry or a modern fish combo, we've got something for everyone.</p>
+    </section>
+  </header>
+
+  <!-- Why Choose Us -->
+  <section id="why-choose-us">
+    <h1>Why Choose Us</h1>
+    <ul>
+      <li>Fresh, locally-sourced fish every day</li>
+      <li>Hygienic preparation and fast service</li>
+      <li>Affordable prices with generous portions</li>
+      <li>Friendly customer service</li>
+      <li>Convenient location and delivery options</li>
+    </ul>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Image</th>
+            <th>Price (Ksh)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ugali + Fish</td>
+            <td><img src="images/ugali-fish.jpeg" alt="Ugali with fish" width="80" /></td>
+            <td>160/=</td>
+          </tr>
+          <tr>
+            <td>Fish + Fries</td>
+            <td><img src="images/fish-rice.jpeg" alt="Fish with fries" width="80" /></td>
+            <td>200/=</td>
+          </tr>
+          <tr>
+            <td>Fish Dry Fry</td>
+            <td><img src="images/fish-dryfry.jpeg" alt="Dry fried fish" width="80" /></td>
+            <td>100–300/=</td>
+          </tr>
+          <tr>
+            <td>Fish + Rice</td>
+            <td><img src="images/fish-rice.jpeg" alt="Fish with rice" width="80" /></td>
+            <td>160/=</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Order -->
+  <section id="order">
+    <h2>Place Your Order</h2>
+    <form action="#" method="POST" autocomplete="on" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Your Details</legend>
+        <label for="orderId">Order ID:</label>
+        <input type="text" id="orderId" name="orderId" value="ORD12345" readonly>
+
+        <label for="name">Enter Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="Criticos Onyango" required>
+
+        <label for="phone">Enter Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="0700387580" required pattern="[0-9]{10,13}" minlength="10" maxlength="13">
+      </fieldset>
+
+      <fieldset>
+        <legend>Your Order</legend>
+        <label for="menuItem">Choose a Dish:</label>
+        <select id="menuItem" name="menuItem" required>
+          <option value="">-- Select from Menu --</option>
+          <option value="ugali_fish">Ugali + Fish</option>
+          <option value="fish_fries">Fish + Fries</option>
+          <option value="fish_dry">Fish Dry Fry</option>
+          <option value="fish_rice">Fish + Rice</option>
+        </select>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" placeholder="Enter quantity" required>
+
+        <input type="submit" value="Place Order">
+      </fieldset>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mugwero's Fish Haven. All rights reserved.</p>
+    <p>Contact us: <a href="mailto:fishhavennairobi@gmail.com">fishhavennairobi@gmail.com</a> | Phone: 0700387580</p>
+    <p>Follow us on 
+      <a href="https://facebook.com/mugwerosfishhaven" target="_blank">Facebook</a> | 
+      <a href="https://instagram.com/mugwerosfishhaven" target="_blank">Instagram</a> | 
+      <a href="https://tiktok.com/@mugwerosfishhaven" target="_blank">TikTok</a>
+    </p>
+  </footer>
+
+</body>
+</html>
